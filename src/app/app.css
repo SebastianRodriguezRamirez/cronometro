@@ -1,0 +1,64 @@
+﻿.pagina {
+  background: #0f0f0f;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: Arial;
+}
+h1 {
+  color: #ff2d2d;
+  font-size: 24px;
+  letter-spacing: 3px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+h3 {
+  color: #ff2d2d;
+  font-size: 16px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+.contenedor {
+  border: 2px solid #ff2d2d;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #1a1a1a;
+  border-radius: 16px;
+  width: 320px;
+}
+.numero {
+  font-size: 80px;
+  font-weight: bold;
+  color: #ff2d2d;
+  border: 2px solid #ff2d2d;
+  width: 180px;
+  height: 130px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 30px;
+  border-radius: 10px;
+  background: #0f0f0f;
+}
+.botones {
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+}
+button {
+  padding: 12px 28px;
+  border: 2px solid #ff2d2d;
+  border-radius: 30px;
+  background: transparent;
+  color: #ff2d2d;
+  cursor: pointer;
+  font-size: 15px;
+}
+button:hover {
+  background: #ff2d2d;
+  color: #000;
+}
